@@ -14,5 +14,6 @@
 - 💼 [LinkedIn](https://www.linkedin.com/in/dr-andre-luiz-franca-batista/)
 - 🌐 [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/6730030915781776)
 - 🧠 [GitHub Repos](https://github.com/andreluizfrancabatista?tab=repositories)
+- :computer: [Personal website](https://andrebatista.dev.br)
 
 ---
